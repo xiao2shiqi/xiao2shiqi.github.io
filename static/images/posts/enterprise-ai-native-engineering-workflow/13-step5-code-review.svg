@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 40px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 600; }
+      .lbl { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 700; }
+      .ct { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+      .ct-b { fill: #1E40AF; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 800; }
+      .ct-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 800; }
+      .cb { fill: #52525B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15.5px; font-weight: 600; }
+      .sm { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14px; font-weight: 600; }
+      .red { fill: #D65A62; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15.5px; font-weight: 700; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#3B82C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="560" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="76" text-anchor="middle">Step 5 · /code-review：双轴并行独立审查</text>
+  <text class="sub" x="640" y="116" text-anchor="middle">开 2 个全新干净子 Agent 分别盯「规范」与「需求」，并排汇报、绝不混排互相掩盖</text>
+
+  <!-- ==================== 1. MAIN AGENT PREP ==================== -->
+  <text class="lbl" x="176" y="174" text-anchor="middle">① 主 Agent 准备范围与材料</text>
+  <rect x="44" y="196" width="264" height="314" rx="20" fill="#FFFFFF" stroke="#18181B" stroke-width="2.6"/>
+
+  <rect x="70" y="222" width="212" height="72" rx="12" fill="#F4F4F5" stroke="#18181B" stroke-width="2"/>
+  <text class="ct" x="176" y="254" text-anchor="middle" style="font-size:17.5px;">1. 确定 Review 范围</text>
+  <text class="sm" x="176" y="278" text-anchor="middle">相对 master 的 diff 与提交</text>
+
+  <rect x="70" y="310" width="212" height="82" rx="12" fill="#F8FDFB" stroke="#46A888" stroke-width="2"/>
+  <text class="ct-g" x="176" y="344" text-anchor="middle" style="font-size:17px;">2. 找到原始 Spec</text>
+  <text class="sm" x="176" y="370" text-anchor="middle">Issue / 传入路径 / docs 目录</text>
+
+  <rect x="70" y="408" width="212" height="82" rx="12" fill="#EFF6FF" stroke="#3B82C4" stroke-width="2"/>
+  <text class="ct-b" x="176" y="442" text-anchor="middle" style="font-size:17px;">3. 搜集规范与最佳实践</text>
+  <text class="sm" x="176" y="468" text-anchor="middle">仓库规范 +《重构》12条基线</text>
+
+  <!-- Fork arrows -->
+  <path d="M 314 351 C 344 351, 344 274, 378 274" fill="none" stroke="#3B82C4" stroke-width="2.8" marker-end="url(#arr-b)"/>
+  <path d="M 314 351 C 344 351, 344 432, 378 432" fill="none" stroke="#46A888" stroke-width="2.8" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== 2. TWO PARALLEL FRESH SUB-AGENTS ==================== -->
+  <text class="lbl" x="626" y="174" text-anchor="middle">② 派发 2 个全新干净子 Agent 并行审查</text>
+
+  <!-- Top Sub-Agent: Standards -->
+  <rect x="386" y="196" width="480" height="146" rx="18" fill="#F8FBFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <text class="ct-b" x="414" y="234">子 Agent A · Standards（规范与质量轴）</text>
+  <line x1="412" y1="250" x2="840" y2="250" stroke="#DBEAFE" stroke-width="1.6"/>
+  <text class="cb" x="414" y="280">• 查仓库明文规范违规（硬红线，引用具体规则）</text>
+  <text class="cb" x="414" y="308">• 查 12 条经典设计质量最佳实践（仅作建议；团队规范优先）</text>
+  <text class="sm" x="414" y="332">跳过 Linter / 编译器已能检查的机械项 · 报告 ≤ 400 字</text>
+
+  <!-- Bottom Sub-Agent: Spec -->
+  <rect x="386" y="364" width="480" height="146" rx="18" fill="#F8FDFB" stroke="#46A888" stroke-width="2.8"/>
+  <text class="ct-g" x="414" y="402">子 Agent B · Spec（需求还原度轴）</text>
+  <line x1="412" y1="418" x2="840" y2="418" stroke="#D1EAE0" stroke-width="1.6"/>
+  <text class="cb" x="414" y="448">• 漏做 / 只做一半的需求   • 擅自加料（Scope Creep）</text>
+  <text class="cb" x="414" y="476">• 看似做了但实现跑偏（每条必引 Spec 原文）</text>
+  <text class="sm" x="414" y="500">若无 Spec 则明确跳过并说明 · 报告 ≤ 400 字</text>
+
+  <!-- Merge arrows -->
+  <path d="M 872 274 C 906 274, 906 351, 940 351" fill="none" stroke="#3B82C4" stroke-width="2.8" marker-end="url(#arr-b)"/>
+  <path d="M 872 432 C 906 432, 906 351, 940 351" fill="none" stroke="#46A888" stroke-width="2.8" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== 3. SIDE-BY-SIDE REPORT ==================== -->
+  <text class="lbl" x="1092" y="174" text-anchor="middle">③ 主 Agent 当前会话并排汇总</text>
+  <rect x="948" y="196" width="288" height="314" rx="20" fill="#FFFFFF" stroke="#18181B" stroke-width="2.8"/>
+
+  <rect x="974" y="224" width="236" height="54" rx="10" fill="#EFF6FF" stroke="#3B82C4" stroke-width="2"/>
+  <text class="ct-b" x="1092" y="258" text-anchor="middle" style="font-size:18px;">## Standards 报告</text>
+
+  <rect x="974" y="294" width="236" height="54" rx="10" fill="#F8FDFB" stroke="#46A888" stroke-width="2"/>
+  <text class="ct-g" x="1092" y="328" text-anchor="middle" style="font-size:18px;">## Spec 报告</text>
+
+  <line x1="974" y1="368" x2="1210" y2="368" stroke="#E4E4E7" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text class="red" x="1092" y="400" text-anchor="middle">✗ 故意不合并、不重排</text>
+  <text class="cb" x="1092" y="432" text-anchor="middle">防「规范过掩盖需求错」</text>
+  <text class="cb" x="1092" y="460" text-anchor="middle">防「需求对掩盖代码差」</text>
+  <text class="sm" x="1092" y="492" text-anchor="middle">末尾仅汇总各轴总数与最严重项</text>
+</svg>

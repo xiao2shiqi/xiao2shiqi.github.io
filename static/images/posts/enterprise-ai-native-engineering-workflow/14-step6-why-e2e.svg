@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 38px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 600; }
+      .panel-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 22px; font-weight: 800; }
+      .panel-r { fill: #B91C1C; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 22px; font-weight: 800; }
+      .item-t { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17.5px; font-weight: 700; }
+      .item-b { fill: #27272A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16.5px; font-weight: 600; }
+      .item-s { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14.5px; font-weight: 600; }
+      .mid { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15px; font-weight: 700; }
+      .foot { fill: #2E8B6E; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 800; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="560" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="68" text-anchor="middle">为什么必须补 Step 6？Matt 原版 6 步工作流缺了关键一环</text>
+  <text class="sub" x="640" y="106" text-anchor="middle">Matt 原版验证止步于本地 TDD 与审查；搬进多微服务交易平台，还缺「真实环境端到端验证」</text>
+
+  <!-- ==================== LEFT PANEL: MATT 1-6 (CHECKED) ==================== -->
+  <rect x="44" y="136" width="494" height="352" rx="20" fill="#F8FDFB" stroke="#46A888" stroke-width="2.6"/>
+  <text class="panel-g" x="76" y="178">✓ Matt 原版 6 步工作流（已有）</text>
+  <line x1="72" y1="196" x2="510" y2="196" stroke="#D1EAE0" stroke-width="1.8"/>
+
+  <!-- 1 -->
+  <rect x="76" y="214" width="22" height="22" rx="5" fill="#46A888"/>
+  <path d="M 81 225 L 85.5 229.5 L 93 220.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="112" y="231">1. /grill-with-docs</text>
+  <text class="item-s" x="304" y="231">需求拷问清盲猜</text>
+
+  <!-- 2 -->
+  <rect x="76" y="254" width="22" height="22" rx="5" fill="#46A888"/>
+  <path d="M 81 265 L 85.5 269.5 L 93 260.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="112" y="271">2. /to-spec</text>
+  <text class="item-s" x="304" y="271">方案落盘跟踪器</text>
+
+  <!-- 3 -->
+  <rect x="76" y="294" width="22" height="22" rx="5" fill="#46A888"/>
+  <path d="M 81 305 L 85.5 309.5 L 93 300.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="112" y="311">3. /to-tickets</text>
+  <text class="item-s" x="304" y="311">竖切垂直小切片</text>
+
+  <!-- 4 -->
+  <rect x="76" y="334" width="22" height="22" rx="5" fill="#46A888"/>
+  <path d="M 81 345 L 85.5 349.5 L 93 340.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="112" y="351">4. /implement</text>
+  <text class="item-s" x="304" y="351">本地 TDD 红绿实现</text>
+
+  <!-- 5 -->
+  <rect x="76" y="374" width="22" height="22" rx="5" fill="#46A888"/>
+  <path d="M 81 385 L 85.5 389.5 L 93 380.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="112" y="391">5. /code-review</text>
+  <text class="item-s" x="304" y="391">双轴并行独立审查</text>
+
+  <!-- 6 -->
+  <rect x="76" y="414" width="22" height="22" rx="5" fill="#46A888"/>
+  <path d="M 81 425 L 85.5 429.5 L 93 420.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="112" y="431">6. /retro</text>
+  <text class="item-s" x="304" y="431">复盘改进工程环境</text>
+
+  <text class="item-s" x="291" y="468" text-anchor="middle" style="fill:#2E8B6E;">注：全部验证均止步于「本地环境」</text>
+
+  <!-- ==================== MIDDLE ARROW ==================== -->
+  <text class="mid" x="614" y="294" text-anchor="middle">搬进真实</text>
+  <text class="mid" x="614" y="314" text-anchor="middle">生产团队</text>
+  <path d="M 556 330 L 668 330" fill="none" stroke="#18181B" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== RIGHT PANEL: MISSING E2E WORKFLOW ==================== -->
+  <rect x="686" y="136" width="550" height="352" rx="20" fill="#FFF9F9" stroke="#D65A62" stroke-width="2.8" stroke-dasharray="8,6"/>
+  <text class="panel-r" x="718" y="178">☐ 多微服务团队需要、但原版缺失的一环</text>
+  <line x1="714" y1="196" x2="1208" y2="196" stroke="#F4C7CA" stroke-width="1.8"/>
+
+  <!-- Big Unchecked Target Box -->
+  <rect x="718" y="216" width="28" height="28" rx="6" fill="#FFFFFF" stroke="#D65A62" stroke-width="2.6"/>
+  <text class="item-t" x="760" y="237" style="font-size:21px;fill:#B91C1C;">真实环境端到端验证（e2e-verify）</text>
+
+  <rect x="718" y="264" width="488" height="198" rx="14" fill="#FFFFFF" stroke="#F4C7CA" stroke-width="2"/>
+  <text class="item-b" x="742" y="300">1. 打破本地单测「既当裁判又当运动员」</text>
+  <text class="item-b" x="742" y="340">2. 跑通编译 · 构建 · ~5 分钟发版部署全链路</text>
+  <text class="item-b" x="742" y="380">3. 覆盖多微服务强依赖（Feign / 分库 / 运营后台）</text>
+  <text class="item-b" x="742" y="420">4. 真实 test / uat 交出硬证据，才放心交测流转</text>
+
+  <!-- Bottom bridge -->
+  <text class="foot" x="640" y="528" text-anchor="middle">↓ 因此我们在 Step 5 之后补齐这一环：Step 6「e2e-verify」</text>
+</svg>

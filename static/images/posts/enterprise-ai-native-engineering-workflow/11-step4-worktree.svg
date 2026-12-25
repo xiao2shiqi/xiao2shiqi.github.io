@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Comic Sans MS', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 36px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Comic Sans MS', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 19px; font-weight: 600; }
+      .hint { fill: #8E8E93; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Comic Sans MS', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15px; }
+      .h { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Comic Sans MS', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 22px; font-weight: 700; }
+      .b { fill: #27272A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Comic Sans MS', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 600; }
+      .s { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Comic Sans MS', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14px; }
+      .red { fill: #D65A62; }
+      .green { fill: #46A888; }
+      .blue { fill: #2563EB; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#3B82C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="620" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="70" text-anchor="middle">Git Worktree 物理隔离：多任务物理隔离，AI 并行开发不打架</text>
+  <text class="sub" x="640" y="108" text-anchor="middle">每个需求自动从 master 拉独立分支到专属目录，物理护栏卡死“分支串味”，多 Agent 可同时干活</text>
+
+  <!-- Left: Clean Baseline -->
+  <rect x="50.0" y="238.0" width="210.0" height="176.0" rx="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5" stroke-linejoin="round"/>
+  <text class="hint" x="155" y="274" text-anchor="middle">统一干净基线</text>
+  <text class="h" x="155" y="314" text-anchor="middle">origin/master</text>
+  <text class="s" x="155" y="352" text-anchor="middle">严禁从 test/uat 拉分支</text>
+  <text class="s red" x="155" y="380" text-anchor="middle" font-weight="700">git-guard 物理拦截</text>
+
+  <!-- Split arrows to 2 parallel worktrees -->
+  <path d="M 266 294 C 315 294, 325 232, 372 232" fill="none" stroke="#3B82C4" stroke-width="2.6" marker-end="url(#arr-b)"/>
+  <path d="M 266 358 C 315 358, 325 432, 372 432" fill="none" stroke="#46A888" stroke-width="2.6" marker-end="url(#arr-g)"/>
+
+  <!-- Middle: Parallel Worktree Lanes -->
+  <rect x="366.0" y="144.0" width="520.0" height="388.0" rx="16" fill="none" stroke="#94A3B8" stroke-width="2.0" stroke-dasharray="7,5" stroke-linejoin="round"/>
+  <text class="hint" x="626" y="176" text-anchor="middle">独立 Worktree 目录（同任务多仓归拢一处，物理隔离）</text>
+
+  <!-- Lane A -->
+  <rect x="388.0" y="194.0" width="476.0" height="134.0" rx="12" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.6" stroke-linejoin="round"/>
+  <text class="h blue" x="414" y="230">需求 A：feature/PROJ-101/...</text>
+  <text class="s" x="414" y="258">目录：worktree/feature-PROJ-101/&#123;order, equity&#125;/</text>
+  <text class="b" x="414" y="298">Agent A 独立编码 + 本地编译（互不干扰）</text>
+
+  <!-- Lane B -->
+  <rect x="388.0" y="356.0" width="476.0" height="134.0" rx="12" fill="#FFFFFF" stroke="#46A888" stroke-width="2.6" stroke-linejoin="round"/>
+  <text class="h green" x="414" y="392">需求 B：feature/PROJ-102/...</text>
+  <text class="s" x="414" y="420">目录：worktree/feature-PROJ-102/&#123;product, admin&#125;/</text>
+  <text class="b" x="414" y="460">Agent B 同步并行开发（零切分支、零覆盖）</text>
+
+  <!-- Arrows to One-way Merge -->
+  <path d="M 870 262 C 915 262, 922 308, 962 308" fill="none" stroke="#3B82C4" stroke-width="2.6" marker-end="url(#arr-b)"/>
+  <path d="M 870 422 C 915 422, 922 356, 962 356" fill="none" stroke="#46A888" stroke-width="2.6" marker-end="url(#arr-g)"/>
+
+  <!-- Right: One-way Promotion -->
+  <rect x="970.0" y="200.0" width="260.0" height="264.0" rx="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.6" stroke-linejoin="round"/>
+  <text class="h" x="1100" y="242" text-anchor="middle">单向合并发布</text>
+  <path d="M 1024.0 252.0 Q 1100.0 250.8 1176.0 252.6" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linecap="round"/>
+
+  <rect x="1002.0" y="274.0" width="196.0" height="42.0" rx="8" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.2" stroke-linejoin="round"/>
+  <text class="b blue" x="1100" y="301" text-anchor="middle" font-size="16">1. 合入 test（验证）</text>
+
+  <path d="M 1100 320 L 1100 340" fill="none" stroke="#18181B" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="1002.0" y="344.0" width="196.0" height="42.0" rx="8" fill="#FFFFFF" stroke="#46A888" stroke-width="2.2" stroke-linejoin="round"/>
+  <text class="b green" x="1100" y="371" text-anchor="middle" font-size="16">2. uat → master</text>
+
+  <text class="s red" x="1100" y="418" text-anchor="middle" font-weight="700">✕ 禁止反向合入开发分支</text>
+  <text class="s" x="1100" y="444" text-anchor="middle">提交与合并均须人确认</text>
+
+  <text class="s" x="640" y="578" text-anchor="middle">结合 git-workflow + git-guard：既支持多需求多 Agent 并行提效，又从物理上杜绝环境分支污染</text>
+
+</svg>

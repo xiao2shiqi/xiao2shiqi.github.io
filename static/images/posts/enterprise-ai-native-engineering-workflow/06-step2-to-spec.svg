@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 40px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 600; }
+      .lbl { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 700; }
+      .ct { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 23px; font-weight: 800; }
+      .ct-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 24px; font-weight: 800; }
+      .cb { fill: #52525B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 600; }
+      .chip { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 700; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 15px; font-weight: 700; fill: #3B82C4; }
+      .mono-g { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 15px; font-weight: 700; fill: #46A888; }
+      .foot { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 18px; font-weight: 600; }
+    </style>
+    <marker id="arr-b" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#3B82C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="84" text-anchor="middle">Step 2 · /to-spec：把对话共识推到问题跟踪器</text>
+  <text class="sub" x="640" y="126" text-anchor="middle">汇总前面聊清的上下文 + 术语词典 + ADR，整理成完整 Spec 持久化，保住 Smart Zone</text>
+
+  <!-- ==================== LEFT: 3 INPUTS ==================== -->
+  <text class="lbl" x="206" y="186" text-anchor="middle">① 汇总三类已有上下文（不再反问）</text>
+
+  <rect x="56" y="208" width="300" height="92" rx="14" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.4"/>
+  <text class="ct" x="206" y="246" text-anchor="middle">💬 当前对话 Context</text>
+  <text class="cb" x="206" y="278" text-anchor="middle">grill 里已拍板的全部决策</text>
+
+  <rect x="56" y="318" width="300" height="92" rx="14" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.4"/>
+  <text class="ct" x="206" y="356" text-anchor="middle">📖 术语词典</text>
+  <text class="mono" x="206" y="388" text-anchor="middle">GLOSSARY.md</text>
+
+  <rect x="56" y="428" width="300" height="92" rx="14" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.4"/>
+  <text class="ct" x="206" y="466" text-anchor="middle">⚖️ 架构决策记录</text>
+  <text class="mono" x="206" y="498" text-anchor="middle">docs/adr/</text>
+
+  <!-- 3 converging arrows -> Center -->
+  <path d="M 362 254 Q 406 254 438 336" fill="none" stroke="#3B82C4" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-b)"/>
+  <path d="M 362 364 L 434 364" fill="none" stroke="#3B82C4" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-b)"/>
+  <path d="M 362 474 Q 406 474 438 392" fill="none" stroke="#3B82C4" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-b)"/>
+
+  <!-- ==================== CENTER: SYNTHESIZE SPEC ==================== -->
+  <text class="lbl" x="634" y="186" text-anchor="middle">② 整理为结构化 Spec</text>
+  <rect x="444" y="208" width="380" height="312" rx="20" fill="#FAFAFA" stroke="#18181B" stroke-width="2.8"/>
+  <text class="ct" x="634" y="256" text-anchor="middle">📄 /to-spec 完整方案</text>
+
+  <rect x="478" y="278" width="312" height="40" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text class="chip" x="634" y="304" text-anchor="middle">问题陈述 + 方案 + 详尽用户故事</text>
+
+  <rect x="478" y="330" width="312" height="40" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text class="chip" x="634" y="356" text-anchor="middle">先定测试入口（越少越高层越好）</text>
+
+  <rect x="478" y="382" width="312" height="40" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text class="chip" x="634" y="408" text-anchor="middle">已拍板的实现决策 + 不做清单</text>
+
+  <text class="cb" x="634" y="460" text-anchor="middle">✗ 不写易过期的文件路径与代码片段</text>
+  <text class="cb" x="634" y="490" text-anchor="middle">✓ 只锁定持久的业务与架构契约</text>
+
+  <!-- Arrow Center -> Right -->
+  <path d="M 832 364 L 896 364" fill="none" stroke="#46A888" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== RIGHT: ISSUE TRACKER ==================== -->
+  <text class="lbl" x="1064" y="186" text-anchor="middle">③ 直接推送并打标</text>
+  <rect x="906" y="208" width="316" height="312" rx="20" fill="#F8FDFB" stroke="#46A888" stroke-width="3"/>
+  <!-- Cloud upload icon -->
+  <path d="M 1044 282 L 1086 282 A 13 13 0 0 0 1083 256 A 19 19 0 0 0 1047 251 A 14 14 0 0 0 1044 282 Z" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 1065 275 L 1065 258 M 1058 265 L 1065 258 L 1072 265" fill="none" stroke="#46A888" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text class="ct-g" x="1064" y="330" text-anchor="middle">问题跟踪器</text>
+  <text class="mono-g" x="1064" y="362" text-anchor="middle">GitHub / GitLab / Jira</text>
+  <line x1="946" y1="386" x2="1182" y2="386" stroke="#D1FAE5" stroke-width="2"/>
+  <text class="cb" x="1064" y="422" text-anchor="middle">打标 ready-for-agent</text>
+  <text class="cb" x="1064" y="456" text-anchor="middle">单一真相源 · 跨会话无缝接手</text>
+  <text class="cb" x="1064" y="490" text-anchor="middle">→ 接 /to-tickets 或 /implement</text>
+
+  <!-- Footer -->
+  <text class="foot" x="640" y="592" text-anchor="middle">记忆外部化：关掉当前长对话，新开干净窗口直接从跟踪器领单，把 AI 锁在 Smart Zone 里</text>
+</svg>

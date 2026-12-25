@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 38px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 600; }
+      .lbl { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 700; }
+      .lbl-g { fill: #46A888; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 800; }
+      .ct { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 23px; font-weight: 800; }
+      .ct-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 24px; font-weight: 800; }
+      .cb { fill: #52525B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 600; }
+      .chip { fill: #2E7D5E; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 700; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 15px; font-weight: 700; fill: #2563EB; }
+      .strike { fill: #A1A1AA; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 600; text-decoration: line-through; }
+    </style>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-d" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text class="title" x="640" y="84" text-anchor="middle">多微服务团队落地补充：接入已有知识库，无需从零建词典</text>
+  <text class="sub" x="640" y="126" text-anchor="middle">保留 Matt 原版拷问主流程，只做 1 处轻量外挂——直接复用团队已有业务资产</text>
+
+  <!-- ==================== LEFT: MATT BASE (COMPACT) ==================== -->
+  <rect x="64" y="216" width="330" height="290" rx="20" fill="#FAFAFA" stroke="#3B82C4" stroke-width="2.6" stroke-dasharray="9,6"/>
+  <text class="lbl" x="229" y="254" text-anchor="middle">Matt 原版主流程（完全保留）</text>
+  <text class="ct" x="229" y="294" text-anchor="middle">/grill-with-docs</text>
+
+  <!-- Compact pill strip -->
+  <rect x="94" y="320" width="270" height="48" rx="10" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2"/>
+  <text class="cb" x="229" y="350" text-anchor="middle">查现状 → 分轮拷问 → 共识交接</text>
+
+  <!-- Replaced slot -->
+  <rect x="94" y="394" width="270" height="84" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2" stroke-dasharray="5,4"/>
+  <text class="lbl" x="229" y="422" text-anchor="middle">原版需从零维护单仓文档</text>
+  <text class="strike" x="229" y="454" text-anchor="middle">GLOSSARY.md / docs/adr/</text>
+
+  <!-- Plug-in arrow from Center Knowledge Base to Matt Base -->
+  <path d="M 480 436 L 402 436" fill="none" stroke="#46A888" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-g)"/>
+  <text class="lbl-g" x="441" y="418" text-anchor="middle">直接接入</text>
+
+  <!-- ==================== CENTER: SAAS EXISTING KNOWLEDGE BASE ==================== -->
+  <rect x="488" y="216" width="376" height="290" rx="20" fill="#F8FDFB" stroke="#46A888" stroke-width="3"/>
+  <!-- Database / Knowledge icon -->
+  <ellipse cx="676" cy="262" rx="26" ry="9" fill="none" stroke="#46A888" stroke-width="2.6"/>
+  <path d="M 650 262 L 650 288 A 26 9 0 0 0 702 288 L 702 262" fill="none" stroke="#46A888" stroke-width="2.6"/>
+  <path d="M 650 275 A 26 9 0 0 0 702 275" fill="none" stroke="#46A888" stroke-width="2.2"/>
+
+  <text class="ct-g" x="676" y="328" text-anchor="middle">团队已有业务知识库</text>
+  <text class="mono" x="676" y="356" text-anchor="middle">.harness/knowledge/</text>
+
+  <!-- 3 Asset Chips -->
+  <rect x="520" y="378" width="312" height="32" rx="8" fill="#FFFFFF" stroke="#46A888" stroke-width="1.8"/>
+  <text class="chip" x="676" y="400" text-anchor="middle">领域术语与核心实体定义</text>
+
+  <rect x="520" y="418" width="312" height="32" rx="8" fill="#FFFFFF" stroke="#46A888" stroke-width="1.8"/>
+  <text class="chip" x="676" y="440" text-anchor="middle">多微服务核心表 · 状态流转 · 契约</text>
+
+  <rect x="520" y="458" width="312" height="32" rx="8" fill="#FFFFFF" stroke="#46A888" stroke-width="1.8"/>
+  <text class="chip" x="676" y="480" text-anchor="middle">知识卡作线索 · 回当前代码自证</text>
+
+  <!-- Arrow Center -> Right Benefit -->
+  <path d="M 872 361 L 928 361" fill="none" stroke="#18181B" stroke-width="3" stroke-linecap="round" marker-end="url(#arr-d)"/>
+
+  <!-- ==================== RIGHT: RESULT / VALUE ==================== -->
+  <rect x="938" y="216" width="278" height="290" rx="20" fill="#FFFFFF" stroke="#18181B" stroke-width="2.8"/>
+  <!-- Spark / Check icon -->
+  <circle cx="1077" cy="272" r="22" fill="none" stroke="#46A888" stroke-width="2.8"/>
+  <path d="M 1066 272 L 1074 280 L 1089 264" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text class="ct" x="1077" y="330" text-anchor="middle">直接复用已有资产</text>
+  <line x1="974" y1="354" x2="1180" y2="354" stroke="#E4E4E7" stroke-width="2" stroke-dasharray="6,5"/>
+  <text class="cb" x="1077" y="392" text-anchor="middle">✓ 不用从零沉淀术语表</text>
+  <text class="cb" x="1077" y="428" text-anchor="middle">✓ 不用重复维护单仓 ADR</text>
+  <text class="cb" x="1077" y="464" text-anchor="middle">✓ 提问更准、少问外行题</text>
+</svg>

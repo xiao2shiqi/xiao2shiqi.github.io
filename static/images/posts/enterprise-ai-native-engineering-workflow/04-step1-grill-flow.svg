@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 40px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 22px; font-weight: 600; }
+      .num { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15px; font-weight: 700; }
+      .ct { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+      .cb { fill: #52525B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 600; }
+      .red { fill: #D65A62; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 700; }
+      .green { fill: #46A888; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 800; }
+      .blue { fill: #3B82C4; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 800; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14.5px; font-weight: 700; fill: #3B82C4; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#D65A62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#3B82C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text class="title" x="640" y="88" text-anchor="middle">Step 1 · /grill-with-docs 核心流程</text>
+  <text class="sub" x="640" y="132" text-anchor="middle">别急着让 AI 写代码——先让它反过来拷问你，把隐含假设清零</text>
+
+  <!-- ==================== 1. 查现状 ==================== -->
+  <rect x="38" y="244" width="194" height="220" rx="18" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <circle cx="131" cy="298" r="17" fill="none" stroke="#3B82C4" stroke-width="2.8"/>
+  <line x1="143" y1="310" x2="156" y2="323" stroke="#3B82C4" stroke-width="3" stroke-linecap="round"/>
+  <text class="num" x="135" y="352" text-anchor="middle">STEP 1</text>
+  <text class="ct" x="135" y="388" text-anchor="middle">看现状查冲突</text>
+  <text class="cb" x="135" y="424" text-anchor="middle">读代码 + 词典</text>
+
+  <path d="M 238 354 L 268 354" fill="none" stroke="#18181B" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== 2. 决策树拷问 ==================== -->
+  <rect x="276" y="244" width="204" height="220" rx="18" fill="#FFFFFF" stroke="#D65A62" stroke-width="2.8"/>
+  <circle cx="378" cy="284" r="7" fill="none" stroke="#D65A62" stroke-width="2.6"/>
+  <line x1="373" y1="290" x2="356" y2="312" stroke="#D65A62" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="383" y1="290" x2="400" y2="312" stroke="#D65A62" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="354" cy="316" r="6" fill="none" stroke="#D65A62" stroke-width="2.4"/>
+  <circle cx="402" cy="316" r="6" fill="none" stroke="#D65A62" stroke-width="2.4"/>
+  <text class="num" x="378" y="352" text-anchor="middle">STEP 2</text>
+  <text class="ct" x="378" y="388" text-anchor="middle">分轮次拷问</text>
+  <text class="cb" x="378" y="424" text-anchor="middle">事实自查 · 人拍板</text>
+
+  <!-- Loop arrow under Step 2 -->
+  <path d="M 430 474 C 422 532, 334 532, 326 476" fill="none" stroke="#D65A62" stroke-width="2.4" stroke-dasharray="6,5" marker-end="url(#arr-r)"/>
+  <text class="red" x="378" y="556" text-anchor="middle">逐轮追问，直到无隐含假设</text>
+
+  <path d="M 486 354 L 516 354" fill="none" stroke="#18181B" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== 3. 写词典 ==================== -->
+  <rect x="524" y="244" width="194" height="220" rx="18" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <path d="M 597 284 Q 609 278 621 284 L 621 320 Q 609 314 597 320 Z" fill="none" stroke="#3B82C4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 621 284 Q 633 278 645 284 L 645 320 Q 633 314 621 320 Z" fill="none" stroke="#3B82C4" stroke-width="2.5" stroke-linejoin="round"/>
+  <text class="num" x="621" y="352" text-anchor="middle">STEP 3</text>
+  <text class="ct" x="621" y="388" text-anchor="middle">敲定写词典</text>
+  <text class="mono" x="621" y="424" text-anchor="middle">GLOSSARY.md</text>
+
+  <path d="M 724 354 L 754 354" fill="none" stroke="#18181B" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== 4. 关键决策写 ADR ==================== -->
+  <rect x="762" y="244" width="212" height="220" rx="18" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <line x1="868" y1="280" x2="868" y2="322" stroke="#3B82C4" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="846" y1="290" x2="890" y2="290" stroke="#3B82C4" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 846 290 L 838 308 L 854 308 Z" fill="none" stroke="#3B82C4" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M 890 290 L 882 308 L 898 308 Z" fill="none" stroke="#3B82C4" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="856" y1="322" x2="880" y2="322" stroke="#3B82C4" stroke-width="2.5" stroke-linecap="round"/>
+  <text class="num" x="868" y="352" text-anchor="middle">STEP 4</text>
+  <text class="ct" x="868" y="388" text-anchor="middle">关键决策写 ADR</text>
+  <text class="cb" x="868" y="422" text-anchor="middle">重大权衡才写</text>
+  <text class="mono" x="868" y="446" text-anchor="middle">docs/adr/</text>
+
+  <!-- ==================== 5. 共识交接（双分叉） ==================== -->
+  <!-- Upper fork: 复杂需求 -> /to-spec -->
+  <path d="M 980 330 Q 1012 288 1044 288" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr-g)"/>
+  <rect x="1052" y="236" width="194" height="106" rx="16" fill="#F8FDFB" stroke="#46A888" stroke-width="2.8"/>
+  <text class="num" x="1149" y="264" text-anchor="middle">STEP 5 · 复杂需求</text>
+  <text class="green" x="1149" y="298" text-anchor="middle">→ /to-spec</text>
+  <text class="cb" x="1149" y="326" text-anchor="middle">沉淀书面方案</text>
+
+  <!-- Lower fork: 简单需求 -> /implement -->
+  <path d="M 980 378 Q 1012 422 1044 422" fill="none" stroke="#3B82C4" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr-b)"/>
+  <rect x="1052" y="370" width="194" height="106" rx="16" fill="#FAFDFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <text class="num" x="1149" y="398" text-anchor="middle">STEP 5 · 简单需求</text>
+  <text class="blue" x="1149" y="432" text-anchor="middle">→ /implement</text>
+  <text class="cb" x="1149" y="460" text-anchor="middle">直接快车道编码</text>
+</svg>

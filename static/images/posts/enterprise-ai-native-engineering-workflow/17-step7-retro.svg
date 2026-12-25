@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 40px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 600; }
+      .num { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15px; font-weight: 700; }
+      .ct { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 22px; font-weight: 800; }
+      .ct-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 22px; font-weight: 800; }
+      .cb { fill: #52525B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 600; }
+      .sm { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14.5px; font-weight: 600; }
+      .foot-t { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16.5px; font-weight: 700; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="560" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="76" text-anchor="middle">Step 7 · /retro 核心流程：给 AI 实习生做复盘</text>
+  <text class="sub" x="640" y="116" text-anchor="middle">收工后别直接关窗口——让 AI 翻看刚才的“监控录像”，把踩过的坑变成永久环境升级</text>
+
+  <!-- ==================== STEP 1 ==================== -->
+  <rect x="44" y="182" width="250" height="248" rx="20" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <!-- Book icon -->
+  <path d="M 145 220 Q 157 214 169 220 L 169 254 Q 157 248 145 254 Z" fill="none" stroke="#3B82C4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 169 220 Q 181 214 193 220 L 193 254 Q 181 248 169 254 Z" fill="none" stroke="#3B82C4" stroke-width="2.5" stroke-linejoin="round"/>
+  <text class="num" x="169" y="292" text-anchor="middle">STEP 1</text>
+  <text class="ct" x="169" y="328" text-anchor="middle">先看备忘录规矩</text>
+  <text class="cb" x="169" y="366" text-anchor="middle">读 writing-for-agents</text>
+  <text class="sm" x="169" y="396" text-anchor="middle">免得小本本越写越啰嗦</text>
+
+  <path d="M 300 306 L 336 306" fill="none" stroke="#18181B" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== STEP 2 ==================== -->
+  <rect x="344" y="182" width="250" height="248" rx="20" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.8"/>
+  <!-- Replay / Monitor icon -->
+  <circle cx="469" cy="236" r="19" fill="none" stroke="#3B82C4" stroke-width="2.5"/>
+  <path d="M 464 228 L 478 236 L 464 244 Z" fill="#3B82C4"/>
+  <text class="num" x="469" y="292" text-anchor="middle">STEP 2</text>
+  <text class="ct" x="469" y="328" text-anchor="middle">翻看“监控录像”</text>
+  <text class="cb" x="469" y="366" text-anchor="middle">回看本轮聊天记录</text>
+  <text class="sm" x="469" y="396" text-anchor="middle">定位卡壳、绕弯与犯蠢处</text>
+
+  <path d="M 600 306 L 636 306" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== STEP 3 (CORE) ==================== -->
+  <rect x="644" y="182" width="290" height="248" rx="20" fill="#F8FDFB" stroke="#46A888" stroke-width="3"/>
+  <!-- Magnifier / Checklist icon -->
+  <circle cx="785" cy="232" r="16" fill="none" stroke="#46A888" stroke-width="2.6"/>
+  <line x1="797" y1="244" x2="808" y2="255" stroke="#46A888" stroke-width="2.8" stroke-linecap="round"/>
+  <text class="num" x="789" y="292" text-anchor="middle" style="fill:#46A888;">STEP 3 · 核心</text>
+  <text class="ct-g" x="789" y="328" text-anchor="middle">对照 7 问自己找茬</text>
+  <text class="cb" x="789" y="366" text-anchor="middle">路牌 · 安检门 · 规矩放哪</text>
+  <text class="sm" x="789" y="396" text-anchor="middle">瘦身 · 删废话 · 省钱 · 开视野</text>
+
+  <path d="M 940 306 L 976 306" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== STEP 4 ==================== -->
+  <rect x="984" y="182" width="252" height="248" rx="20" fill="#FFFFFF" stroke="#18181B" stroke-width="2.8"/>
+  <!-- Check circle icon -->
+  <circle cx="1110" cy="236" r="19" fill="none" stroke="#46A888" stroke-width="2.6"/>
+  <path d="M 1100 236 L 1107 243 L 1121 229" fill="none" stroke="#46A888" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="num" x="1110" y="292" text-anchor="middle">STEP 4</text>
+  <text class="ct" x="1110" y="328" text-anchor="middle">交“整改报告”</text>
+  <text class="cb" x="1110" y="366" text-anchor="middle">最要命的排最前面</text>
+  <text class="sm" x="1110" y="396" text-anchor="middle">人拍板后再改环境</text>
+
+  <!-- Bottom clean takeaway strip -->
+  <rect x="84" y="468" width="1112" height="52" rx="14" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+  <text class="foot-t" x="640" y="500" text-anchor="middle">核心理念：干活 AI 脑子最累 → AGENTS.md 只留精简路牌 ｜ 质检 AI 只看 diff 最闲 → 拿厚《审查手册》挑刺</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 38px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 600; }
+      .panel-t-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 23px; font-weight: 800; }
+      .panel-t-r { fill: #B91C1C; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 23px; font-weight: 800; }
+      .item-t { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 18px; font-weight: 700; }
+      .item-s { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14.5px; font-weight: 600; }
+      .mid { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15px; font-weight: 700; }
+      .foot { fill: #2E8B6E; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 17px; font-weight: 700; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="540" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="68" text-anchor="middle">多微服务落地缺口：Matt 原版已做的 vs 多微服务团队还缺的</text>
+  <text class="sub" x="640" y="106" text-anchor="middle">原版单仓单分支很好用，但搬进多微服务、多环境分支的 SaaS 团队，还有 2 件事没被勾上</text>
+
+  <!-- ==================== LEFT PANEL: MATT DONE (CHECKED) ==================== -->
+  <rect x="44" y="138" width="526" height="334" rx="20" fill="#F8FDFB" stroke="#46A888" stroke-width="2.6"/>
+  <text class="panel-t-g" x="76" y="182">✓ Matt /implement 已做的</text>
+  <line x1="72" y1="200" x2="542" y2="200" stroke="#D1EAE0" stroke-width="1.8"/>
+
+  <!-- Item 1 -->
+  <rect x="76" y="220" width="24" height="24" rx="6" fill="#46A888"/>
+  <path d="M 82 232 L 86.5 236.5 L 94.5 227" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="114" y="238">拉取工单并报标题确认</text>
+  <text class="item-s" x="114" y="260">直接在当前分支开写，不自动建/切分支</text>
+
+  <!-- Item 2 -->
+  <rect x="76" y="282" width="24" height="24" rx="6" fill="#46A888"/>
+  <path d="M 82 294 L 86.5 298.5 L 94.5 289" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="114" y="300">调 /tdd 红绿交替小步实现</text>
+  <text class="item-s" x="114" y="322">高频跑类型检查与单文件测试，不做大重构</text>
+
+  <!-- Item 3 -->
+  <rect x="76" y="344" width="24" height="24" rx="6" fill="#46A888"/>
+  <path d="M 82 356 L 86.5 360.5 L 94.5 351" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="114" y="362">跑全量测试后自动 commit</text>
+  <text class="item-s" x="114" y="384">测试通过即直接提交到当前分支</text>
+
+  <!-- Item 4 -->
+  <rect x="76" y="406" width="24" height="24" rx="6" fill="#46A888"/>
+  <path d="M 82 418 L 86.5 422.5 L 94.5 413" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="item-t" x="114" y="424">调 /code-review 并追加修复提交</text>
+  <text class="item-s" x="114" y="446">自动衔接审查，修完问题追加 commit</text>
+
+  <!-- ==================== MIDDLE ARROW ==================== -->
+  <text class="mid" x="640" y="284" text-anchor="middle">搬进多微服务</text>
+  <text class="mid" x="640" y="304" text-anchor="middle">团队落地</text>
+  <path d="M 588 320 L 688 320" fill="none" stroke="#18181B" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== RIGHT PANEL: SAAS UNCHECKED TODOS ==================== -->
+  <rect x="708" y="138" width="528" height="334" rx="20" fill="#FFF9F9" stroke="#D65A62" stroke-width="2.6" stroke-dasharray="8,6"/>
+  <text class="panel-t-r" x="740" y="182">☐ 多微服务团队本地还缺的（待勾上）</text>
+  <line x1="736" y1="200" x2="1208" y2="200" stroke="#F4C7CA" stroke-width="1.8"/>
+
+  <!-- Todo 1 -->
+  <rect x="740" y="244" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#D65A62" stroke-width="2.5"/>
+  <text class="item-t" x="780" y="262" style="font-size:20px;">遵守团队多环境分支规范</text>
+  <text class="item-s" x="780" y="290" style="font-size:15.5px;">必须从 master 拉分支、单向推进 test → uat → master</text>
+  <text class="item-s" x="780" y="312" style="font-size:15.5px;">严禁反向合入环境分支</text>
+
+  <!-- Todo 2 -->
+  <rect x="740" y="352" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#D65A62" stroke-width="2.5"/>
+  <text class="item-t" x="780" y="370" style="font-size:20px;">多微服务 × 多需求并行物理隔离</text>
+  <text class="item-s" x="780" y="398" style="font-size:15.5px;">原版不自动切分支；咱们一需求常跨多个微服务仓</text>
+  <text class="item-s" x="780" y="420" style="font-size:15.5px;">全挤在主目录切分支，多任务/多 AI 极易互相覆盖</text>
+
+  <!-- Bottom bridge -->
+  <text class="foot" x="640" y="512" text-anchor="middle">↓ 下面看我们怎么用「Git Worktree 物理隔离 + git-guard 护栏」把右边 2 个框勾上</text>
+</svg>

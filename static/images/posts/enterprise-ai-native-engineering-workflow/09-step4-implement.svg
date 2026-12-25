@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 40px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 600; }
+      .lbl { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 700; }
+      .ct { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+      .ct-g { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+      .cb { fill: #52525B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15.5px; font-weight: 600; }
+      .red { fill: #D65A62; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 800; }
+      .green { fill: #2E8B6E; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 16px; font-weight: 800; }
+      .sm { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14px; font-weight: 600; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#D65A62" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#3B82C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="560" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="76" text-anchor="middle">Step 4 · /implement：原版真实 4 步执行链</text>
+  <text class="sub" x="640" y="116" text-anchor="middle">拉单确认 → TDD 红绿交替写 → 全量测试后先 commit → 调 /code-review 修完再追加 commit</text>
+
+  <!-- ==================== 1. PULL TICKET ==================== -->
+  <text class="lbl" x="152" y="174" text-anchor="middle">① 拉单确认</text>
+  <rect x="40" y="196" width="224" height="310" rx="20" fill="#FFFFFF" stroke="#18181B" stroke-width="2.6"/>
+  <rect x="122" y="224" width="60" height="42" rx="8" fill="#F4F4F5" stroke="#18181B" stroke-width="2.2"/>
+  <line x1="133" y1="239" x2="171" y2="239" stroke="#18181B" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="133" y1="251" x2="161" y2="251" stroke="#71717A" stroke-width="2.2" stroke-linecap="round"/>
+  <text class="ct" x="152" y="304" text-anchor="middle">拉取 Spec / 工单</text>
+  <line x1="68" y1="326" x2="236" y2="326" stroke="#E4E4E7" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text class="cb" x="152" y="362" text-anchor="middle">去跟踪器拉取工单与 Spec</text>
+  <text class="cb" x="152" y="396" text-anchor="middle">开工前报标题（歧义先问）</text>
+  <text class="cb" x="152" y="430" text-anchor="middle">直接在当前分支写代码</text>
+  <text class="sm" x="152" y="472" text-anchor="middle">（不自动建分支 / 切分支）</text>
+
+  <path d="M 270 351 L 306 351" fill="none" stroke="#18181B" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== 2. TDD RED-GREEN LOOP ==================== -->
+  <text class="lbl" x="506" y="174" text-anchor="middle">② 调 /tdd：红绿交替实现</text>
+  <rect x="314" y="196" width="384" height="310" rx="20" fill="#F8FDFB" stroke="#46A888" stroke-width="2.8"/>
+
+  <!-- Red box -->
+  <rect x="338" y="226" width="148" height="106" rx="14" fill="#FFF8F8" stroke="#D65A62" stroke-width="2.4"/>
+  <circle cx="412" cy="256" r="10" fill="#D65A62"/>
+  <text class="red" x="412" y="290" text-anchor="middle">1. 写失败测试</text>
+  <text class="sm" x="412" y="314" text-anchor="middle">测约定入口(Seam)</text>
+
+  <!-- Green box -->
+  <rect x="526" y="226" width="148" height="106" rx="14" fill="#FFFFFF" stroke="#46A888" stroke-width="2.4"/>
+  <circle cx="600" cy="256" r="10" fill="#46A888"/>
+  <text class="green" x="600" y="290" text-anchor="middle">2. 写代码跑通</text>
+  <text class="sm" x="600" y="314" text-anchor="middle">最小代码不过度写</text>
+
+  <path d="M 490 268 L 518 268" fill="none" stroke="#46A888" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-g)"/>
+  <path d="M 600 338 C 600 374, 412 374, 412 340" fill="none" stroke="#D65A62" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arr-r)"/>
+  <text class="sm" x="506" y="384" text-anchor="middle">一次一条小切片 · 交替循环</text>
+
+  <line x1="344" y1="406" x2="668" y2="406" stroke="#D1EAE0" stroke-width="1.6"/>
+  <text class="cb" x="506" y="438" text-anchor="middle">过程高频跑：类型检查 + 单文件测试</text>
+  <text class="cb" x="506" y="472" text-anchor="middle">只测行为不测内部 · 不顺手大重构</text>
+
+  <path d="M 704 351 L 740 351" fill="none" stroke="#46A888" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== 3. FULL TEST & COMMIT ==================== -->
+  <text class="lbl" x="854" y="174" text-anchor="middle">③ 全量测试 + 先 commit</text>
+  <rect x="748" y="196" width="212" height="310" rx="20" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.6"/>
+
+  <rect x="772" y="226" width="164" height="86" rx="12" fill="#EFF6FF" stroke="#3B82C4" stroke-width="2"/>
+  <text class="ct" x="854" y="262" text-anchor="middle" style="fill:#1E40AF;font-size:18px;">跑全量测试套</text>
+  <text class="sm" x="854" y="290" text-anchor="middle">收尾确认无回归</text>
+
+  <path d="M 854 318 L 854 348" fill="none" stroke="#3B82C4" stroke-width="2.4" marker-end="url(#arr-b)"/>
+
+  <rect x="772" y="356" width="164" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text class="ct" x="854" y="394" text-anchor="middle" style="font-size:18px;">自动 commit</text>
+  <text class="cb" x="854" y="424" text-anchor="middle" style="font-size:14.5px;">提交到当前分支</text>
+  <text class="sm" x="854" y="484" text-anchor="middle">先落盘首次实现版</text>
+
+  <path d="M 966 351 L 1002 351" fill="none" stroke="#18181B" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr)"/>
+
+  <!-- ==================== 4. CODE REVIEW & COMMIT FIXES ==================== -->
+  <text class="lbl" x="1125" y="174" text-anchor="middle">④ 审查 + 追加 commit</text>
+  <rect x="1010" y="196" width="230" height="310" rx="20" fill="#FFFFFF" stroke="#18181B" stroke-width="2.8"/>
+
+  <rect x="1034" y="226" width="182" height="86" rx="12" fill="#F8FDFB" stroke="#46A888" stroke-width="2.2"/>
+  <text class="ct-g" x="1125" y="262" text-anchor="middle" style="font-size:18px;">调 /code-review</text>
+  <text class="sm" x="1125" y="290" text-anchor="middle">基于提交审查代码</text>
+
+  <path d="M 1125 318 L 1125 348" fill="none" stroke="#46A888" stroke-width="2.4" marker-end="url(#arr-g)"/>
+
+  <rect x="1034" y="356" width="182" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text class="ct" x="1125" y="394" text-anchor="middle" style="font-size:18px;">修复并追加提交</text>
+  <text class="cb" x="1125" y="424" text-anchor="middle" style="font-size:14.5px;">Commit fixes on top</text>
+  <text class="sm" x="1125" y="484" text-anchor="middle">实现与修复提交分离</text>
+</svg>

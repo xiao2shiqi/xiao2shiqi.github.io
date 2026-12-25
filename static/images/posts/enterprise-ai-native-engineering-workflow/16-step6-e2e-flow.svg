@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
+  <defs>
+    <style>
+      .title { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 38px; font-weight: 800; }
+      .sub { fill: #C97A82; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 20px; font-weight: 600; }
+      .hint { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15px; font-weight: 700; }
+      .h { fill: #18181B; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+      .b { fill: #27272A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15.5px; font-weight: 600; }
+      .s { fill: #71717A; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 13.5px; font-weight: 600; }
+      .red { fill: #D65A62; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 14px; font-weight: 700; }
+      .green { fill: #166534; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+      .green-s { fill: #2E8B6E; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 15.5px; font-weight: 800; }
+      .blue { fill: #1E40AF; font-family: 'Yuppy SC', 'Wawati SC', 'Chalkboard SE', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif; font-size: 21px; font-weight: 800; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1.5 2 L 10 6 L 1.5 10" fill="none" stroke="#46A888" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="560" fill="#FFFFFF"/>
+
+  <text class="title" x="640" y="72" text-anchor="middle">Step 6 · e2e-verify：不听嘴上说「改好了」，只认 E2E 硬证据</text>
+  <text class="sub" x="640" y="110" text-anchor="middle">承接 Spec 测试方案确认范围 → 在 test / uat 备齐真实数据 → 真实跑全链 → 交付可独立复核的硬证据包</text>
+
+  <!-- ==================== STEP 1: CONFIRM SCOPE ==================== -->
+  <rect x="36" y="176" width="256" height="320" rx="18" fill="#F8FBFF" stroke="#3B82C4" stroke-width="2.5"/>
+  <text class="hint" x="164" y="212" text-anchor="middle" style="fill:#3B82C4;">STEP 1 · 承接用例确认</text>
+  <text class="blue" x="164" y="250" text-anchor="middle">承接 Spec 方案</text>
+  <line x1="64" y1="270" x2="264" y2="270" stroke="#DBEAFE" stroke-width="1.8"/>
+  <text class="b" x="164" y="310" text-anchor="middle">• 复用 /to-spec 测试方案</text>
+  <text class="b" x="164" y="348" text-anchor="middle">• 细化为正例 / 边界 / UI</text>
+  <text class="b" x="164" y="386" text-anchor="middle">• 无 Spec 则按改动现拆</text>
+  <text class="s" x="164" y="458" text-anchor="middle">人快速扫一眼确认无遗漏</text>
+
+  <path d="M 298 336 L 330 336" fill="none" stroke="#18181B" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- ==================== STEP 2: PREPARE REAL DATA ==================== -->
+  <rect x="336" y="176" width="268" height="320" rx="18" fill="#FFFFFF" stroke="#3B82C4" stroke-width="2.5"/>
+  <text class="hint" x="470" y="212" text-anchor="middle" style="fill:#3B82C4;">STEP 2 · 准备真实数据</text>
+  <text class="h" x="470" y="250" text-anchor="middle">仅限 test / uat 环境</text>
+  <line x1="364" y1="270" x2="576" y2="270" stroke="#E4E4E7" stroke-width="1.8"/>
+  <text class="b" x="470" y="310" text-anchor="middle">• 查只读 DB &amp; ES 日志</text>
+  <text class="b" x="470" y="348" text-anchor="middle">• 确认测试环境已发新版</text>
+  <text class="b" x="470" y="386" text-anchor="middle">• 有现成数据直接复用</text>
+  <text class="b" x="470" y="424" text-anchor="middle">• 无则按用例构建基础数据</text>
+  <text class="red" x="470" y="466" text-anchor="middle">✗ 绝不触碰 master 生产</text>
+
+  <path d="M 610 336 L 642 336" fill="none" stroke="#18181B" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- ==================== STEP 3: RUN REAL E2E ==================== -->
+  <rect x="648" y="176" width="246" height="320" rx="18" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5"/>
+  <text class="hint" x="771" y="212" text-anchor="middle">STEP 3 · 真实跑全链</text>
+  <text class="h" x="771" y="250" text-anchor="middle">像真实用户一样执行</text>
+  <line x1="674" y1="270" x2="868" y2="270" stroke="#E4E4E7" stroke-width="1.8"/>
+
+  <rect x="670" y="294" width="202" height="72" rx="12" fill="#F8FBFF" stroke="#3B82C4" stroke-width="2.2"/>
+  <text class="b" x="771" y="326" text-anchor="middle">真实接口调用</text>
+  <text class="s" x="771" y="352" text-anchor="middle">逐条跑通正例 + 反例</text>
+
+  <rect x="670" y="388" width="202" height="72" rx="12" fill="#F8FDFB" stroke="#46A888" stroke-width="2.2"/>
+  <text class="b" x="771" y="420" text-anchor="middle">浏览器真实操作 UI</text>
+  <text class="s" x="771" y="446" text-anchor="middle">涉及前端自动点运营后台</text>
+
+  <path d="M 900 336 L 932 336" fill="none" stroke="#46A888" stroke-width="2.8" marker-end="url(#arr-g)"/>
+
+  <!-- ==================== STEP 4: EVIDENCE PACK ==================== -->
+  <rect x="938" y="176" width="306" height="320" rx="18" fill="#F8FDFB" stroke="#46A888" stroke-width="2.8"/>
+  <text class="hint" x="1091" y="212" text-anchor="middle" style="fill:#46A888;">STEP 4 · 交付硬证据</text>
+  <text class="green" x="1091" y="250" text-anchor="middle">可独立复核的「证据包」</text>
+  <line x1="966" y1="270" x2="1216" y2="270" stroke="#D1EAE0" stroke-width="1.8"/>
+  <text class="b" x="964" y="310">✓  测试租户 &amp; 真实业务单号</text>
+  <text class="b" x="964" y="346">✓  用例入参 &amp; 接口实际响应</text>
+  <text class="b" x="964" y="382">✓  全链路 ES Trace ID 与截图</text>
+  <text class="b" x="964" y="418">✓  只读 DB 落库 &amp; 余额核对</text>
+  <text class="green-s" x="1091" y="468" text-anchor="middle">→ 审完证据包放心交测！</text>
+</svg>
