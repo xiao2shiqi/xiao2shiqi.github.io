@@ -1,5 +1,5 @@
 +++
-date = '2026-12-25T22:30:00+08:00'
+date = '2026-12-25T22:00:00+08:00'
 draft = false
 title = '从 Vibe Coding 到生产级 AI Native 研发底座：多微服务团队的工程落地与踩坑复盘'
 description = '过去一年带多微服务研发团队从个人 Vibe Coding 升级到企业级 Agent Harness 底座的完整实战复盘：Home Repo、Git Worktree 机械护栏、真实 E2E 证据包、508 张知识卡审计与 Code Graph 自愈，以及生产级答疑 Agent 的真实大盘数据。'
