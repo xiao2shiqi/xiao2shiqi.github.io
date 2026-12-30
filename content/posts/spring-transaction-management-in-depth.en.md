@@ -3,7 +3,6 @@ title = 'Spring Transaction Management Explained'
 date = 2025-11-19T00:00:00+08:00
 draft = false
 description = 'This article delves into Spring declarative transaction usage scenarios, core configuration, AOP mechanisms, key annotation attributes, and common pitfalls and best practices'
-author = 'Xiaobin'
 tags = ['Spring','Transaction','Transaction Management']
 +++
 

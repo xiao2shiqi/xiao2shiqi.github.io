@@ -3,7 +3,6 @@ title = '深入解析 Spring 事务管理'
 date = 2025-11-19T00:00:00+08:00
 draft = false
 description = '本文深入探讨了 Spring 声明式事务的使用场景、核心配置、AOP 机制、关键注解属性以及常见坑点与最佳实践。'
-author = '肖斌'
 tags = ['Spring','事务','事务管理']
 +++
 

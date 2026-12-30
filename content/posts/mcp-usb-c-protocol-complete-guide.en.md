@@ -180,5 +180,3 @@ Multi-agent systems: specialized agents can interoperate through MCP contracts, 
 MCP is still early. OAuth support and server discovery standards are still evolving. But its position as an interface layer between AI and software ecosystems is already becoming clear.
 
 If you are building in AI engineering, this is a protocol worth understanding deeply.
-
-![AI coding group QR code](/images/posts/mcp-usb-c-protocol-complete-guide/community_qr.jpg)

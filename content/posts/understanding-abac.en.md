@@ -348,16 +348,6 @@ When managing tens of thousands of attributes, how do we track them? Are they re
 
 Metaattributes ensure the ACM runs stably and intelligently. They are like "manufacturing dates" or "origins" on food packaging, helping the system manage data correctly.
 
-### ABAC Attribute Management (Summary)
-
-ABAC dynamically decides permissions based on attributes. If data is incomplete or inconsistent, it fails.
-- **Clear definition**: Attributes like Position, Classification, and Time must be precise.
-- **Subject maintenance**: Departments like HR and Security ensure data authoritative and consistent.
-- **Object maintenance**: Resources like files and apps must be correctly tagged; unauthorized modification must be prevented.
-- **Metaattributes**: Metadata about attributes (reliability, staleness, scope) ensures intelligent and secure decisions.
-
-In conclusion, ABAC depends on accurate attribute management. Standardized and uniformly managed attributes, along with metaattributes, provide a smart, flexible, and secure solution for complex enterprise IT environments.
-
 ### Enterprise-level Distributed ACM (Access Control Mechanism)
 
 In small systems, access control is centralized. However, in large enterprises, this leads to performance bottlenecks and single-point failures. Enterprises adopt a **Distributed Access Control Mechanism (ACM)** for availability, reliability, and scalability. Based on needs, ACM can be centralized, distributed, or hybrid.

@@ -214,7 +214,3 @@ MCP 解决的不是模型「能不能理解」的问题，而是「怎么安全�
 
 
 现在它还在早期——OAuth 认证才刚加进来，标准化的 Server 发现机制还在路上。但这些都是协议成熟过程中正常的事。作为下一代 AI 应用的基础层，MCP 的位置已经很清晰了，生态也在快速建立。
-
-如果你也在关注 AI 工程方向的进展，欢迎进群交流，一起学。
-
-![AI coding 交流群二维码](/images/posts/mcp-usb-c-protocol-complete-guide/community_qr.jpg)
