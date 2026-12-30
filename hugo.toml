@@ -45,7 +45,7 @@ defaultContentLanguage = "zh"
     # 社交图标 (全局通用)
     [[params.socialIcons]]
         name = "x"
-        url = "http://x.com/xiao2shiqi"
+        url = "https://x.com/xiao2shiqi"
 
     [[params.socialIcons]]
         name = "github"
@@ -67,28 +67,20 @@ defaultContentLanguage = "zh"
 
     [languages.zh.params.homeInfoParams]
         Title = "肖斌 · 架构与 AI 工程实践"
-        Content = "<div class='home-info-github'> <img src='/images/avatar.jpg' alt='肖斌'> <div> <p>你好，我是肖斌。15 年全栈与复杂 B 端商业系统架构师，目前聚焦企业级 AI 工程化——包括 Agent Harness 设计、存量多微服务治理与研发效能体系建设。</p> <p>这里记录系统架构思考、生产级 AI Coding 工作流与一线工程复盘。更多过往项目见<a href='/projects/'>作品集</a>，同行交流见<a href='/about/'>关于</a>。</p> </div> </div> <style>.home-info-github { display: flex; align-items: center; gap: 40px; text-align: left; margin: 20px 0; } .home-info-github img { width: 180px; height: 180px; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1); } .home-info-github div { flex: 1; } @media (max-width: 600px) { .home-info-github { flex-direction: column; text-align: center; } }</style>"
+        Content = "<div class='home-info-github'> <img src='/images/avatar.jpg' alt='肖斌'> <div> <p>你好，我是肖斌。15 年全栈与复杂 B 端商业系统架构师，目前聚焦企业级 AI 工程化——包括 Agent Harness 设计、存量多微服务治理与研发效能体系建设。</p> <p>这里记录系统架构思考、生产级 AI Coding 工作流与一线工程复盘。更多过往项目见<a href='/projects/'>作品集</a>，同行交流见<a href='/about/'>关于</a>。</p> </div> </div> <style>.home-info-github { display: flex; align-items: center; gap: 40px; text-align: left; margin: 20px 0; } .home-info-github img { width: 180px; height: 180px; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1); } .home-info-github div { flex: 1; } @media (max-width: 600px) { .home-info-github { flex-direction: column; text-align: center; gap: 16px; } .home-info-github img { width: 110px; height: 110px; } }</style>"
 
     [[languages.zh.menu.main]]
         name = "文章"
         url = "/posts"
         weight = 1
     [[languages.zh.menu.main]]
-        name = "作品集"
-        url = "/projects"
-        weight = 2
-    [[languages.zh.menu.main]]
-        name = "标签"
-        url = "/tags"
-        weight = 3
-    [[languages.zh.menu.main]]
         name = "搜索"
         url = "/search"
-        weight = 4
+        weight = 2
     [[languages.zh.menu.main]]
         name = "关于"
         url = "/about"
-        weight = 5
+        weight = 3
 
 [languages.en]
     languageName = "English"
@@ -102,25 +94,17 @@ defaultContentLanguage = "zh"
 
     [languages.en.params.homeInfoParams]
         Title = "Xiao Bin · Architecture & AI Engineering"
-        Content = "<div class='home-info-github'> <img src='/images/avatar.jpg' alt='Xiao Bin'> <div> <p>Hi, I'm Xiao Bin—a full-stack and B2B commercial systems architect with 15 years of experience, currently focused on enterprise AI engineering: Agent Harness design, legacy multi-microservice governance, and engineering productivity.</p> <p>Here I write about system architecture, production AI coding workflows, and engineering retrospectives. See past work in <a href='/en/projects/'>Portfolio</a>, or connect via <a href='/en/about/'>About</a>.</p> </div> </div> <style>.home-info-github { display: flex; align-items: center; gap: 40px; text-align: left; margin: 20px 0; } .home-info-github img { width: 180px; height: 180px; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1); } .home-info-github div { flex: 1; } @media (max-width: 600px) { .home-info-github { flex-direction: column; text-align: center; } }</style>"
+        Content = "<div class='home-info-github'> <img src='/images/avatar.jpg' alt='Xiao Bin'> <div> <p>Hi, I'm Xiao Bin—a full-stack and B2B commercial systems architect with 15 years of experience, currently focused on enterprise AI engineering: Agent Harness design, legacy multi-microservice governance, and engineering productivity.</p> <p>Here I write about system architecture, production AI coding workflows, and engineering retrospectives. See past work in <a href='/en/projects/'>Portfolio</a>, or connect via <a href='/en/about/'>About</a>.</p> </div> </div> <style>.home-info-github { display: flex; align-items: center; gap: 40px; text-align: left; margin: 20px 0; } .home-info-github img { width: 180px; height: 180px; border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.1); } .home-info-github div { flex: 1; } @media (max-width: 600px) { .home-info-github { flex-direction: column; text-align: center; gap: 16px; } .home-info-github img { width: 110px; height: 110px; } }</style>"
 
     [[languages.en.menu.main]]
         name = "Posts"
         url = "/posts"
         weight = 1
     [[languages.en.menu.main]]
-        name = "Portfolio"
-        url = "/projects"
-        weight = 2
-    [[languages.en.menu.main]]
-        name = "Tags"
-        url = "/tags"
-        weight = 3
-    [[languages.en.menu.main]]
         name = "Search"
         url = "/search"
-        weight = 4
+        weight = 2
     [[languages.en.menu.main]]
         name = "About"
         url = "/about"
-        weight = 5
+        weight = 3
