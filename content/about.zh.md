@@ -8,7 +8,7 @@ title = '关于我'
   <img src='/images/avatar.jpg' alt='肖斌'>
   <div>
     <h2>👋 你好，我是 肖斌 (Xiao Bin)</h2>
-    <p>我是一名热爱技术的软件工程师。在这个博客里，我主要记录我的技术笔记、工作心得以及对软件架构的思考。</p>
+    <p>15 年全栈与复杂 B 端商业系统架构师，目前在一线实践企业级 AI 工程化（Agent Harness、存量多仓治理与研发效能体系建设）。</p>
   </div>
 </div>
 
@@ -37,32 +37,20 @@ title = '关于我'
   }
 </style>
 
-目前的关注领域包括：
-- **后端开发**：Java 生态系统、Spring Boot/Cloud
-- **数据库设计**：分库分表、性能优化、事务管理
-- **系统架构**：微服务架构、并发编程、缓存实践
+### 核心关注与一线实践
 
-### 🛠️ 个人作品
+- **企业级 AI 工程化（AI Coding & Agent Harness）**：在存量多微服务代码库中落地端到端 AI Coding 工程闭环——包括需求拷问与 Spec 驱动、分层业务知识库防漂移机制、Git Worktree 物理隔离与机械规范门禁（Hooks / Guardrails）、真实测试环境 E2E 证据包校验，以及生产级问答 Agent 实践。
+- **复杂 B 端商业系统与微服务架构**：长期负责高复杂度 B 端交易、权益/账务与多租户商业系统演进，涵盖领域建模、细粒度权限体系（RBAC / ABAC / OPA）、分库分表、高并发一致性与跨服务治理。
+- **全栈工程与研发效能**：覆盖 Java / Spring 生态与现代前端（Vue / TypeScript）全链路，关注如何用确定性的工程体系（CI/CD、可观测性、自动化测试与规范工具链）放大团队交付质量。
 
-#### [Visual NCE - 沉浸式新概念英语学习](https://nce.xiao27.com/)
+### 过往个人作品
 
-**Visual NCE** 是我开发的一个互动式英语学习项目。它旨在为《新概念英语》（New Concept English）提供更加高效、有趣的数字化学习体验。
+- **[Visual NCE](https://nce.xiao27.com/)**：业余时间用 Vue 3 + Vite + Cloudflare Workers 搭建的新概念英语可视化学习站（已归档维护）。更多过往项目见[作品集](/projects/)。
 
-- **核心愿景**：通过高质量的交互场景和剧本，实现沉浸式视觉学习。
-- **技术栈**：Vue 3 + Vite + TailwindCSS（前端核心）。
-- **主要内容**：支持全四册《新概念英语》的结构化展示与学习卡片。
+### 同行交流
 
-如果你也对英语学习或是这个项目的技术实现感兴趣，欢迎访问 [Visual NCE](https://nce.xiao27.com/) 体验。
+如果你也在实践存量系统的 AI 工程化、Agent Harness 或复杂 B 端架构演进，欢迎来信或在 GitHub 上交流想法：
 
-### 📱 联系方式
-
-如果你想跟我交流技术或者有任何建议，欢迎通过以下方式联系我：
-
-- **微信**: 18198971094（扫码加好友更方便）
-- **Email**: [xiaobin.phoenix@gmail.com](mailto:xiaobin.phoenix@gmail.com)
-- **GitHub**: [@xiao2shiqi](https://github.com/xiao2shiqi)
-- **X (Twitter)**: [@xiao2shiqi](http://x.com/xiao2shiqi)
-
-<img src="/images/wechat_qr.png" alt="微信二维码" style="width: 220px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
-
-感谢你的访问！
+- **Email**：[xiaobin.phoenix@gmail.com](mailto:xiaobin.phoenix@gmail.com)
+- **GitHub**：[@xiao2shiqi](https://github.com/xiao2shiqi)
+- **X (Twitter)**：[@xiao2shiqi](https://x.com/xiao2shiqi)

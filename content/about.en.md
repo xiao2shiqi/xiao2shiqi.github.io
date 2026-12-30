@@ -7,8 +7,8 @@ title = 'About Me'
 <div class='about-header'>
   <img src='/images/avatar.jpg' alt='Xiao Bin'>
   <div>
-    <h2>👋 Hi, I am Xiao Bin</h2>
-    <p>I am a software engineer passionate about technology. In this blog, I mainly record my technical notes, work experiences, and thoughts on software architecture.</p>
+    <h2>👋 Hi, I'm Xiao Bin</h2>
+    <p>Full-stack and B2B commercial systems architect with 15 years of experience, currently practicing enterprise AI engineering—Agent Harness design, legacy multi-repo governance, and engineering productivity.</p>
   </div>
 </div>
 
@@ -37,32 +37,20 @@ title = 'About Me'
   }
 </style>
 
-My current focus areas include:
-- **Back-end Development**: Java Ecosystem, Spring Boot/Cloud
-- **Database Design**: Sharding, Performance Optimization, Transaction Management
-- **System Architecture**: Microservices Architecture, Concurrent Programming, Cache Practices
+### Focus & Hands-On Practice
 
-### 🛠️ Personal Projects
+- **Enterprise AI Engineering (AI Coding & Agent Harness)**: Building end-to-end AI coding loops across legacy multi-microservice codebases—spec-driven interrogation, tiered domain knowledge bases with anti-drift verification, Git Worktree physical isolation with mechanical guardrails (Hooks / Gates), real-environment E2E evidence verification, and production Q&A agents.
+- **Complex B2B Commercial Systems & Microservices Architecture**: Long-term evolution of multi-tenant B2B transaction, entitlement/billing, and operational platforms—covering domain modeling, fine-grained authorization (RBAC / ABAC / OPA), database sharding, high-concurrency consistency, and cross-service governance.
+- **Full-Stack Delivery & Engineering Productivity**: Spanning Java / Spring ecosystems and modern frontend stacks (Vue / TypeScript), focused on pairing deterministic engineering systems (CI/CD, observability, automated testing, and policy toolchains) with AI workflows to raise delivery quality.
 
-#### [Visual NCE - Interactive English Learning](https://nce.xiao27.com/)
+### Past Side Projects
 
-**Visual NCE** is an interactive English learning project I developed. It aims to provide a more efficient and interesting digital learning experience for "New Concept English".
+- **[Visual NCE](https://nce.xiao27.com/)**: An archived weekend project built with Vue 3, Vite, and Cloudflare Workers for visual *New Concept English* study. More past work is listed in my [Portfolio](/en/projects/).
 
-- **Core Vision**: Immersive visual learning through high-quality interaction scenes and scripts.
-- **Tech Stack**: Vue 3 + Vite + TailwindCSS (Frontend core).
-- **Main Content**: Structured display and learning cards for all four volumes of "New Concept English".
+### Connect
 
-If you are interested in English learning or the technical implementation of this project, feel free to visit [Visual NCE](https://nce.xiao27.com/) to experience it.
+If you are also working on enterprise AI engineering, Agent Harness patterns, or complex B2B system architecture, feel free to reach out for peer-to-peer technical discussion:
 
-### 📱 Contact Information
-
-If you want to communicate with me about technology or have any suggestions, feel free to contact me:
-
-- **WeChat**: 18198971094 (scan the QR code below)
 - **Email**: [xiaobin.phoenix@gmail.com](mailto:xiaobin.phoenix@gmail.com)
 - **GitHub**: [@xiao2shiqi](https://github.com/xiao2shiqi)
-- **X (Twitter)**: [@xiao2shiqi](http://x.com/xiao2shiqi)
-
-<img src="/images/wechat_qr.png" alt="WeChat QR code" style="width: 220px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
-
-Thanks for visiting!
+- **X (Twitter)**: [@xiao2shiqi](https://x.com/xiao2shiqi)
