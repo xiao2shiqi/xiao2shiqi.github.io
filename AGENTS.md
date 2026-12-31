@@ -1,6 +1,6 @@
 # Personal Blog (`xiao2shiqi.github.io`)
 
-Hugo static blog deployed to `https://blog.xiao27.com/`.
+Hugo static blog deployed to `https://xiao2shiqi.github.io/`.
 
 ## Content Positioning & Editorial Gate
 
