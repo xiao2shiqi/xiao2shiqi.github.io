@@ -37,7 +37,7 @@ categories = ["Project"]
 
 ### 访问方式
 
-- **官方网站**：[https://nce.xiao27.com/](https://nce.xiao27.com/)
+- **官方网站**：[https://visual-nce.xiaobin-phoenix.workers.dev/](https://visual-nce.xiaobin-phoenix.workers.dev/)
 - **GitHub 代码库**：[https://github.com/xiao2shiqi/visual-nce](https://github.com/xiao2shiqi/visual-nce)
 
 ---

@@ -45,7 +45,7 @@ title = 'About Me'
 
 ### Past Side Projects
 
-- **[Visual NCE](https://nce.xiao27.com/)**: An archived weekend project built with Vue 3, Vite, and Cloudflare Workers for visual *New Concept English* study. More past work is listed in my [Portfolio](/en/projects/).
+- **[Visual NCE](https://visual-nce.xiaobin-phoenix.workers.dev/)**: An archived weekend project built with Vue 3, Vite, and Cloudflare Workers for visual *New Concept English* study. More past work is listed in my [Portfolio](/en/projects/).
 
 ### Connect
 

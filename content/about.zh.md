@@ -45,7 +45,7 @@ title = '关于我'
 
 ### 过往个人作品
 
-- **[Visual NCE](https://nce.xiao27.com/)**：业余时间用 Vue 3 + Vite + Cloudflare Workers 搭建的新概念英语可视化学习站（已归档维护）。更多过往项目见[作品集](/projects/)。
+- **[Visual NCE](https://visual-nce.xiaobin-phoenix.workers.dev/)**：业余时间用 Vue 3 + Vite + Cloudflare Workers 搭建的新概念英语可视化学习站（已归档维护）。更多过往项目见[作品集](/projects/)。
 
 ### 同行交流
 

@@ -37,7 +37,7 @@ Through high-quality interactive scenes and scripts, Visual NCE helps users achi
 
 ### Access
 
-- **Official Website**: [https://nce.xiao27.com/](https://nce.xiao27.com/)
+- **Official Website**: [https://visual-nce.xiaobin-phoenix.workers.dev/](https://visual-nce.xiaobin-phoenix.workers.dev/)
 - **GitHub Repository**: [https://github.com/xiao2shiqi/visual-nce](https://github.com/xiao2shiqi/visual-nce)
 
 ---
